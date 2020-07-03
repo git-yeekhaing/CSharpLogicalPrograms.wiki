@@ -6,4 +6,7 @@ Welcome to the CSharpLogicalPrograms wiki!
 
 There are two ways you can use to swap two numbers without using the third variable:  
 1. By using * and /
-1. By using + and –
+1. By using + and –  
+
+**Question2**  
+Swap two Strings without using the third variable in C#.
