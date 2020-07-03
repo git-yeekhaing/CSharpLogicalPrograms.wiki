@@ -1,0 +1,9 @@
+Welcome to the CSharpLogicalPrograms wiki!
+
+**Question1**:  
+1. Swapping two numbers using a third variable in C#:  
+1. Swap two integers without using the third variable in C#  
+
+There are two ways you can use to swap two numbers without using the third variable:  
+1. By using * and /
+1. By using + and –
