@@ -15,3 +15,12 @@ Swap two Strings without using the third variable in C#.
 Print the Fibonacci Series in two ways. They are as follows:  
 1. Iterative Approach
 1. Recursion Approach  
+
+**Question4**  
+How to find the nth Fibonacci number in the Fibonacci Series in C#?  
+Using Recursion:  
+Without Using Recursive Function:  
+
+**Question5**  
+How to Print the Fibonacci Series up to a given number in C#?
+
